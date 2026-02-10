@@ -1,16 +1,10 @@
-import Link from 'next/link';
-
 export function Footer() {
     return (
-        <footer className="pt-16 pb-12 sm:pt-24 sm:pb-16">
-            <p className="text-sm">
-                <Link
-                    href="https://docs.netlify.com/frameworks/next-js/overview/"
-                    className="decoration-dashed text-primary underline-offset-8"
-                >
-                    Next.js on Netlify
-                </Link>
-            </p>
+        <footer className="pt-12 pb-12 text-sm text-slate-400">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+                <p>Operational data is refreshed every 15 minutes.</p>
+                <p className="text-xs uppercase tracking-[0.3em] text-slate-500">Clearance Tier 2</p>
+            </div>
         </footer>
     );
 }
